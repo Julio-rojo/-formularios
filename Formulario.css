@@ -1,0 +1,70 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 40px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Formulario */
+#form-registro {
+    max-width: 400px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3498db;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Campos de texto y área de texto */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Sección de intereses */
+fieldset {
+    margin-top: 15px;
+    border: 2px solid #3498db;
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #ecf7ff;
+}
+
+legend {
+    font-weight: bold;
+}
+
+/* Botón de envío */
+#btn-registrar {
+    background-color: #230443;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#btn-registrar:hover {
+    background-color: #2980b9;
+}
